@@ -1,0 +1,53 @@
+header {
+        /**
+         * Degradado de color de fondo para el header
+         */
+        color: black;
+        padding: 10px 20px;
+        border-bottom: 1px solid black;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-container {
+        display: flex;
+        align-items: center;
+    }
+
+    .logo {
+        height: 40px;
+        margin-right: 10px;
+    }
+
+    .nombre-tienda {
+        font-size: 1.5rem;
+        margin: 0;
+    }
+
+    .nav-links {
+        display: flex;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        color: #000000;
+        text-decoration: none;
+        margin-left: 20px;
+        font-size: 1rem;
+        padding: 5px 10px;
+    }
+
+    .nav-links a:hover {
+        color: blue;
+        background-color: #c5bfff;
+        padding: 5px 10px;
+    }
+
+    .nav-links a.active {
+        font-weight: bold;
+        border-bottom: 2px solid #fff;
+    }
