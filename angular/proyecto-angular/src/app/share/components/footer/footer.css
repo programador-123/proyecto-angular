@@ -1,0 +1,100 @@
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 20px;
+    background-color: rgb(12, 12, 95);
+    border-top: 1px solid black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    z-index: 1000;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+footer div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+footer img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+footer img:hover {
+    transform: scale(1.15);
+}
+
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+app-root {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+    footer {
+        padding: 15px;
+    }
+
+    footer p {
+        font-size: 0.85rem;
+    }
+
+    footer img {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+/* MOVILES */
+@media (max-width: 480px) {
+    footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    footer p {
+        font-size: 0.8rem;
+    }
+
+    footer div {
+        gap: 20px;
+    }
+
+    footer img {
+        width: 27px;
+        height: 27px;
+    }
+}

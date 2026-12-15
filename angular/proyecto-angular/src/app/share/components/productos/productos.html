@@ -1,0 +1,42 @@
+<main class="contenedor">
+    <h1>Catálogo de Componentes y Equipamiento</h1>
+    <p class="subtitulo">
+        Explora nuestras herramientas y kits seleccionados con garantía de calidad y soporte técnico.
+    </p>
+
+    <div class="grid">
+        @for (p of productos; track p.id) {
+        <article class="card">
+            <div class="card-img">
+            <img [src]="p.imagen" [alt]="p.nombre" />
+            <span class="badge">{{ p.categoria }}</span>
+            </div>
+
+            <div class="card-body">
+            <h2>{{ p.nombre }}</h2>
+            <p class="descripcion">{{ p.descripcion }}</p>
+
+            <div class="caracteristicas">
+                <h3>Características principales:</h3>
+                <ul>
+                @for (c of p.caracteristicas; track c) {
+                    <li>{{ c }}</li>
+                }
+                </ul>
+            </div>
+
+            <div class="card-footer">
+                <div class="precio-box">
+                <span class="precio-label">PRECIO</span>
+                <span class="precio">{{ p.precio }} €</span>
+                </div>
+
+                <button class="btn btn-comprar">Comprar</button>
+                <button class="btn btn-bloqueado" disabled>🔒 Inicia sesión para comprar</button>
+                
+            </div>
+            </div>
+        </article>
+        }
+    </div>
+</main>
